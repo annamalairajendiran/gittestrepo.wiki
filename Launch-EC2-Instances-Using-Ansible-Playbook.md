@@ -45,10 +45,19 @@ Now trying to exeute getting the same error :
 ![image](https://github.com/annamalairajendiran/gittestrepo/assets/137822149/3d7310a1-3c5a-4805-8125-6a87bfca8cb4)
 
 
+Now trouble shoot with below commands
+
+ pip install botocore boto3
 
 
+![image](https://github.com/annamalairajendiran/gittestrepo/assets/137822149/f6ed8cdc-324b-4daa-9cd8-e88b3a2b2ee3)
 
-here guess the issue is becuase of not configure the aws cli now going to do the same.
+Going to execute the command againg
+
+![image](https://github.com/annamalairajendiran/gittestrepo/assets/137822149/f9c2f70b-1eea-4bb6-8b2a-7d5085505180)
+
+
+The issue is becuase of not configure the aws cli now going to do the same.
 
 for that following the below task document : 
 
@@ -61,13 +70,6 @@ https://docs.aws.amazon.com/cli/latest/userguide/getting-started-version.html
 
 
 ![image](https://github.com/annamalairajendiran/gittestrepo/assets/137822149/f3b65714-22b8-4f73-9fb5-ac716bdee51b)
-
-Now trouble shoot with below commands
-
- pip install botocore boto3
-
-
-![image](https://github.com/annamalairajendiran/gittestrepo/assets/137822149/f6ed8cdc-324b-4daa-9cd8-e88b3a2b2ee3)
 
 
 Ater done with that configuration now getting the error related to the AWS CLI configuration
