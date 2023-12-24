@@ -5,7 +5,7 @@ Goal : Launch the ec2 through ansible playbook
 Requirement : liux sysmtem, ansible package, AWS CLI access all in same machine
 Environment : Here running the linux box in aws console
 
-First have to install ansible on linux machine
+# First have to install ansible on linux machine
 
 I have followed this document : 
 
