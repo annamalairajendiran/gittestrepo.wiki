@@ -46,6 +46,8 @@ Now trying to exeute getting the same error :
 
 
 
+
+
 here guess the issue is becuase of not configure the aws cli now going to do the same.
 
 for that following the below task document : 
@@ -60,6 +62,15 @@ https://docs.aws.amazon.com/cli/latest/userguide/getting-started-version.html
 
 ![image](https://github.com/annamalairajendiran/gittestrepo/assets/137822149/f3b65714-22b8-4f73-9fb5-ac716bdee51b)
 
+Now trouble shoot with below commands
+
+ pip install botocore boto3
+
+
+![image](https://github.com/annamalairajendiran/gittestrepo/assets/137822149/f6ed8cdc-324b-4daa-9cd8-e88b3a2b2ee3)
+
+
+Ater done with that configuration now getting the error related to the AWS CLI configuration
 
 goto aws --> search and select the users --> goto security credential --> access keys --> create access key --> command line interface ---> then create access key 
 
@@ -71,9 +82,6 @@ to configure the aws cli login to the linux box
 
 Now trying to execute the ansible commands:
 
-Again am getting the error recheck the configuration
-
-![image](https://github.com/annamalairajendiran/gittestrepo/assets/137822149/8877a6e9-cd0c-43a0-b819-3bd118bc54de)
 
 Now the play book executed successfully.
 ![image](https://github.com/annamalairajendiran/gittestrepo/assets/137822149/16c55c58-792b-4e0a-8928-4ae5219f766b)
