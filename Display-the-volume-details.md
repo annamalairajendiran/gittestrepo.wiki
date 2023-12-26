@@ -3,8 +3,8 @@ Here the ansible script for display the volume in ec2 instance
 
 -----------Script------------------
 
-
-`- name: Get AWS volume information
+###
+- name: Get AWS volume information
   hosts: localhost
   connection: local
   tasks:
@@ -26,7 +26,7 @@ Here the ansible script for display the volume in ec2 instance
     - name: Display attached_volumes information
       debug:
         var: attached_volumes
-`
+###
 -----------------------end--------------------------
 
 Absolutely, let's break down each part of this Ansible playbook in detail for presentation purposes:
