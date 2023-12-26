@@ -26,7 +26,6 @@ Here the ansible script for display the volume in ec2 instance
     - name: Display attached_volumes information
       debug:
         var: attached_volumes
-
 `
 -----------------------end--------------------------
 
