@@ -1,6 +1,6 @@
 Ansbile play book command 
 
----
+`
 - hosts: localhost
   gather_facts: no
   tasks:
@@ -18,7 +18,7 @@ Ansbile play book command
     - debug:
         var: ec2
 
-
+`
 
 This Ansible playbook is designed to create an EC2 instance on AWS using the `ec2_instance` module. Here's a breakdown of each component:
 
