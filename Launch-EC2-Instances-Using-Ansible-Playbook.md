@@ -1,7 +1,6 @@
 Ansbile play book command 
 
-`
-- hosts: localhost
+`- hosts: localhost
   gather_facts: no
   tasks:
     - name: Create EC2 instance
