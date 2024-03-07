@@ -3,8 +3,7 @@
 
 -----------Script------------------
 
-`
-- name: Get AWS volume information
+`- name: Get AWS volume information
   hosts: localhost
   connection: local
   tasks:
@@ -26,7 +25,10 @@
     - name: Display attached_volumes information
       debug:
         var: attached_volumes
-`
+``
+
+
+
 
 
 -----------------------end--------------------------
